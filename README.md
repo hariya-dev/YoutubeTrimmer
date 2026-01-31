@@ -29,7 +29,7 @@ A modern web application for downloading and trimming YouTube videos directly in
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/youtube-trimmer.git
+git clone https://github.com/hariya-dev/YoutubeTrimmer.git
 cd youtube-trimmer
 
 # Start with Docker
