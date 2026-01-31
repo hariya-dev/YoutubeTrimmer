@@ -1,0 +1,49 @@
+.url-input {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.url-input input {
+    flex: 1;
+    padding: 0.875rem 1.25rem;
+    font-size: 0.95rem;
+    border: 1px solid #333;
+    border-radius: 6px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    transition: all 0.2s ease;
+    font-family: 'Inter', sans-serif;
+}
+
+.url-input input:focus {
+    outline: none;
+    border-color: #4a9eff;
+    background: #222;
+}
+
+.url-input input::placeholder {
+    color: #666;
+}
+
+.url-input button {
+    padding: 0.875rem 1.75rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    background: #4a9eff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-family: 'Inter', sans-serif;
+}
+
+.url-input button:hover:not(:disabled) {
+    background: #3a8eef;
+}
+
+.url-input button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}

@@ -1,0 +1,132 @@
+.time-range-selector {
+    background: #16213e;
+    border-radius: 16px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.time-range-selector h3 {
+    margin: 0 0 1.5rem 0;
+    color: #fff;
+    font-size: 1.2rem;
+}
+
+.time-inputs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.time-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.time-input-group label {
+    color: #aaa;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.time-input-group input {
+    padding: 0.75rem;
+    background: #1a1a2e;
+    color: #fff;
+    border: 2px solid #2d3561;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.time-input-group input:focus {
+    outline: none;
+    border-color: #4ecdc4;
+    box-shadow: 0 0 0 3px rgba(78, 205, 196, 0.1);
+}
+
+.time-display {
+    color: #4ecdc4;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.range-sliders {
+    position: relative;
+    height: 60px;
+    margin-bottom: 1rem;
+}
+
+.slider {
+    position: absolute;
+    width: 100%;
+    -webkit-appearance: none;
+    appearance: none;
+    height: 6px;
+    background: transparent;
+    outline: none;
+    pointer-events: none;
+}
+
+.slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    background: #4ecdc4;
+    cursor: pointer;
+    border-radius: 50%;
+    pointer-events: auto;
+    box-shadow: 0 2px 8px rgba(78, 205, 196, 0.6);
+    transition: all 0.3s ease;
+}
+
+.slider::-webkit-slider-thumb:hover {
+    transform: scale(1.2);
+    box-shadow: 0 4px 12px rgba(78, 205, 196, 0.8);
+}
+
+.slider::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    background: #4ecdc4;
+    cursor: pointer;
+    border-radius: 50%;
+    border: none;
+    pointer-events: auto;
+    box-shadow: 0 2px 8px rgba(78, 205, 196, 0.6);
+    transition: all 0.3s ease;
+}
+
+.start-slider {
+    z-index: 2;
+}
+
+.end-slider {
+    z-index: 1;
+}
+
+.slider::-webkit-slider-runnable-track {
+    width: 100%;
+    height: 6px;
+    background: linear-gradient(to right, #2d3561 0%, #4ecdc4 50%, #2d3561 100%);
+    border-radius: 3px;
+}
+
+.duration-info {
+    text-align: center;
+    color: #4ecdc4;
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 0.75rem;
+    background: rgba(78, 205, 196, 0.1);
+    border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+    .time-inputs {
+        grid-template-columns: 1fr;
+    }
+}

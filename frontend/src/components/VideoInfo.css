@@ -1,0 +1,78 @@
+.video-info {
+    background: #151515;
+    border: 1px solid #222;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.thumbnail {
+    width: 280px;
+    height: 158px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+    border: 1px solid #222;
+}
+
+.info-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.info-content h2 {
+    margin: 0 0 0.5rem 0;
+    color: #fff;
+    font-size: 1.2rem;
+    line-height: 1.4;
+    font-weight: 600;
+}
+
+.duration {
+    color: #888;
+    margin: 0 0 1rem 0;
+    font-size: 0.9rem;
+}
+
+.quality-selector {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.quality-selector label {
+    color: #888;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.quality-selector select {
+    padding: 0.5rem 1rem;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    border: 1px solid #333;
+    border-radius: 6px;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.quality-selector select:focus {
+    outline: none;
+    border-color: #4a9eff;
+}
+
+@media (max-width: 768px) {
+    .video-info {
+        flex-direction: column;
+    }
+
+    .thumbnail {
+        width: 100%;
+        height: auto;
+    }
+}

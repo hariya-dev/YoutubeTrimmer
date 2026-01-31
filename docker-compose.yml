@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  youtube-trimmer:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:8000"
+    volumes:
+      - ./temp_videos:/app/temp_videos
+    environment:
+      - MAX_VIDEO_DURATION=900
+      - CLEANUP_INTERVAL_MINUTES=10
+      - FILE_MAX_AGE_HOURS=1
+    restart: unless-stopped
+    container_name: youtube-trimmer-app
+
+volumes:
+  temp_videos:

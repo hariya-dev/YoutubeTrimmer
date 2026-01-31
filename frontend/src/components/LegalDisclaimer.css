@@ -1,0 +1,22 @@
+.disclaimer {
+  background: #2a1f1a;
+  border-left: 4px solid #d97706;
+  color: #fbbf24;
+  padding: 1rem 1.5rem;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.disclaimer-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.disclaimer p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}

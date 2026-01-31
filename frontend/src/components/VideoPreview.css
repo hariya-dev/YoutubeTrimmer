@@ -1,0 +1,35 @@
+.video-preview {
+    background: #16213e;
+    border-radius: 16px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.video-preview h3 {
+    margin: 0 0 1rem 0;
+    color: #fff;
+    font-size: 1.2rem;
+}
+
+.player-wrapper {
+    position: relative;
+    padding-top: 56.25%;
+    /* 16:9 aspect ratio */
+    border-radius: 12px;
+    overflow: hidden;
+    background: #000;
+    margin-bottom: 1rem;
+}
+
+.player-wrapper>div {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.preview-note {
+    color: #aaa;
+    font-size: 0.9rem;
+    margin: 0;
+    text-align: center;
+}
